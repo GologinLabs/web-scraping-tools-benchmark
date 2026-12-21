@@ -1,0 +1,5 @@
+{
+  "browser": {
+    "cdpEndpoint": "wss://cloudbrowser.gologin.com/connect?token=<token>&profile=<profile_id>"
+  }
+}
