@@ -1,0 +1,12 @@
+run_id,tool,tick,minute,at_utc,elapsed_s,logged_in,exit_ip,ip_changed,http_status,note
+20261109T142203Z_json,firecrawl,0,0.03,2026-11-09T14:24:13.842Z,1.795,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,1,1.02,2026-11-09T14:25:13.843Z,1.321,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,2,2.02,2026-11-09T14:26:13.843Z,1.077,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,3,3.04,2026-11-09T14:27:13.844Z,2.236,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,4,4.02,2026-11-09T14:28:13.843Z,1.038,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,5,5.02,2026-11-09T14:29:13.842Z,1.041,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,6,6.02,2026-11-09T14:30:13.843Z,1.087,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,7,7.02,2026-11-09T14:31:13.851Z,1.105,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,8,8.02,2026-11-09T14:32:13.843Z,1.28,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,9,9.04,2026-11-09T14:33:13.842Z,2.128,,IP A,False,200,"stateless API: no login, no session parameter"
+20261109T142203Z_json,firecrawl,10,10.02,2026-11-09T14:34:13.842Z,1.361,,IP A,False,200,"stateless API: no login, no session parameter"

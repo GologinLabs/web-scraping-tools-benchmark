@@ -1,0 +1,12 @@
+run_id,tool,tick,minute,at_utc,elapsed_s,logged_in,exit_ip,ip_changed,http_status,note
+20261118T082212Z_rerun-default,scraperapi,0,0.05,2026-11-18T08:27:03.623Z,2.978,True,IP A,False,200,page 1
+20261118T082212Z_rerun-default,scraperapi,1,1.06,2026-11-18T08:28:03.624Z,3.801,True,IP A,False,200,page 2
+20261118T082212Z_rerun-default,scraperapi,2,2.08,2026-11-18T08:29:03.624Z,4.91,True,IP A,False,200,page 3
+20261118T082212Z_rerun-default,scraperapi,3,3.07,2026-11-18T08:30:03.624Z,3.903,True,IP A,False,200,page 4
+20261118T082212Z_rerun-default,scraperapi,4,4.07,2026-11-18T08:31:03.624Z,4.059,True,IP A,False,200,page 5
+20261118T082212Z_rerun-default,scraperapi,5,5.06,2026-11-18T08:32:03.624Z,3.723,True,IP A,False,200,page 6
+20261118T082212Z_rerun-default,scraperapi,6,6.07,2026-11-18T08:33:03.624Z,4.169,True,IP A,False,200,page 7
+20261118T082212Z_rerun-default,scraperapi,7,7.07,2026-11-18T08:34:03.624Z,4.133,True,IP A,False,200,page 8
+20261118T082212Z_rerun-default,scraperapi,8,8.07,2026-11-18T08:35:03.624Z,4.02,True,IP A,False,200,page 9
+20261118T082212Z_rerun-default,scraperapi,9,9.08,2026-11-18T08:36:03.624Z,4.682,True,IP A,False,200,page 10
+20261118T082212Z_rerun-default,scraperapi,10,10.09,2026-11-18T08:37:03.624Z,5.609,True,IP A,False,200,page 1

@@ -1,0 +1,12 @@
+run_id,tool,tick,minute,at_utc,elapsed_s,logged_in,exit_ip,ip_changed,http_status,note
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,0,0.18,2026-11-10T14:53:39.629Z,10.894,True,IP A,False,,page 1
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,1,1.1,2026-11-10T14:54:39.634Z,6.141,True,IP A,False,,page 2
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,2,2.12,2026-11-10T14:55:39.637Z,7.248,True,IP A,False,,page 3
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,3,3.12,2026-11-10T14:56:39.640Z,7.0,True,IP A,False,,page 4
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,4,4.11,2026-11-10T14:57:39.631Z,6.658,True,IP A,False,,page 5
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,5,5.11,2026-11-10T14:58:39.637Z,6.499,True,IP A,False,,page 6
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,6,6.12,2026-11-10T14:59:39.635Z,7.393,True,IP A,False,,page 7
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,7,7.1,2026-11-10T15:00:39.642Z,6.02,True,IP A,False,,page 8
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,8,8.1,2026-11-10T15:01:39.630Z,6.153,True,IP A,False,,page 9
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,9,9.12,2026-11-10T15:02:39.644Z,7.357,True,IP A,False,,page 10
+20261110T144654Z_us-proxy-final,gologin-cloud-browser-mcp,10,10.35,2026-11-10T15:03:39.630Z,20.701,True,IP A,False,,page 1

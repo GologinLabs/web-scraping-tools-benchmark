@@ -1,0 +1,85 @@
+﻿tool,category,configuration,target_no,target,passes,runs,avg_response_s,result,notes,tested
+Beautiful Soup (+ requests),Open source,"requests + beautifulsoup4, own IP",1,Books to Scrape (static),3,3,1.7,pass 3,,November 2026
+Beautiful Soup (+ requests),Open source,"requests + beautifulsoup4, own IP",2,Quotes scroll (SPA),0,3,1.81,unsupported 3,,November 2026
+Beautiful Soup (+ requests),Open source,"requests + beautifulsoup4, own IP",3,Decathlon UK: MT500 down jacket,0,3,0.95,challenge or error page 3,,November 2026
+Beautiful Soup (+ requests),Open source,"requests + beautifulsoup4, own IP",4,Bayut: Marina Gate 2 listing,0,3,1.21,challenge or error page 3,,November 2026
+Beautiful Soup (+ requests),Open source,"requests + beautifulsoup4, own IP",5,Session (Quotes login + IP echo),,,,logged in 10.02 of 10.02 min; IP never changed,,November 2026
+Scrapy,Open source,"plain Scrapy, own IP, ROBOTSTXT_OBEY off in this run",1,Books to Scrape (static),3,3,0.56,pass 3,,November 2026
+Scrapy,Open source,"plain Scrapy, own IP, ROBOTSTXT_OBEY off in this run",2,Quotes scroll (SPA),0,3,0.59,unsupported 3,,November 2026
+Scrapy,Open source,"plain Scrapy, own IP, ROBOTSTXT_OBEY off in this run",3,Decathlon UK: MT500 down jacket,0,3,1.12,challenge or error page 3,,November 2026
+Scrapy,Open source,"plain Scrapy, own IP, ROBOTSTXT_OBEY off in this run",4,Bayut: Marina Gate 2 listing,0,3,0.28,challenge or error page 3,,November 2026
+Scrapy,Open source,"plain Scrapy, own IP, ROBOTSTXT_OBEY off in this run",5,Session (Quotes login + IP echo),,,,logged in 10.02 of 10.02 min; IP never changed,,November 2026
+Selenium,Open source,"headless Chrome, own IP",1,Books to Scrape (static),3,3,21.46,pass 3,,November 2026
+Selenium,Open source,"headless Chrome, own IP",2,Quotes scroll (SPA),3,3,12.68,pass 3,,November 2026
+Selenium,Open source,"headless Chrome, own IP",3,Decathlon UK: MT500 down jacket,0,3,13.08,challenge or error page 3,,November 2026
+Selenium,Open source,"headless Chrome, own IP",4,Bayut: Marina Gate 2 listing,0,3,14.97,challenge or error page 3,,November 2026
+Selenium,Open source,"headless Chrome, own IP",5,Session (Quotes login + IP echo),,,,logged in 10.02 of 10.02 min; IP never changed,,November 2026
+Playwright,Open source,"headless Chromium, own IP",1,Books to Scrape (static),3,3,4.21,pass 3,,November 2026
+Playwright,Open source,"headless Chromium, own IP",2,Quotes scroll (SPA),3,3,6.17,pass 3,,November 2026
+Playwright,Open source,"headless Chromium, own IP",3,Decathlon UK: MT500 down jacket,0,3,5.56,challenge or error page 3,,November 2026
+Playwright,Open source,"headless Chromium, own IP",4,Bayut: Marina Gate 2 listing,0,3,5.44,challenge or error page 3,,November 2026
+Playwright,Open source,"headless Chromium, own IP",5,Session (Quotes login + IP echo),,,,logged in 10.01 of 10.01 min; IP never changed,,November 2026
+ScraperAPI,Scraping API,"default tier (render=true on targets 2-4), country_code=us",1,Books to Scrape (static),3,3,1.43,pass 3,,November 2026
+ScraperAPI,Scraping API,"default tier (render=true on targets 2-4), country_code=us",2,Quotes scroll (SPA),3,3,10.82,pass 3,,November 2026
+ScraperAPI,Scraping API,"default tier (render=true on targets 2-4), country_code=us",3,Decathlon UK: MT500 down jacket,3,3,17.95,pass 3,,November 2026
+ScraperAPI,Scraping API,"premium=true + render=true, country_code=us",3,Decathlon UK: MT500 down jacket,3,3,22.87,pass 3,,November 2026
+ScraperAPI,Scraping API,"default tier (render=true on targets 2-4), country_code=us",4,Bayut: Marina Gate 2 listing,0,3,56.97,challenge or error page 3,,November 2026
+ScraperAPI,Scraping API,"premium=true + render=true, country_code=us",4,Bayut: Marina Gate 2 listing,0,3,56.29,challenge or error page 3,,November 2026
+ScraperAPI,Scraping API,"default tier (render=true on targets 2-4), country_code=us",5,Session (Quotes login + IP echo),,,,logged in 10.09 of 10.09 min; IP never changed,,November 2026
+ScrapingBee,Scraping API,default tier (render_js=true on targets 2-4),1,Books to Scrape (static),3,3,4.78,pass 3,,November 2026
+ScrapingBee,Scraping API,default tier (render_js=true on targets 2-4),2,Quotes scroll (SPA),3,3,9.78,pass 3,,November 2026
+ScrapingBee,Scraping API,default tier (render_js=true on targets 2-4),3,Decathlon UK: MT500 down jacket,0,3,13.65,challenge or error page 3,,November 2026
+ScrapingBee,Scraping API,"premium_proxy=true + render_js=true, country_code=us",3,Decathlon UK: MT500 down jacket,2,3,51.39,pass 2; network error/timeout 1,,November 2026
+ScrapingBee,Scraping API,default tier (render_js=true on targets 2-4),4,Bayut: Marina Gate 2 listing,0,3,11.95,challenge or error page 3,,November 2026
+ScrapingBee,Scraping API,"premium_proxy=true + render_js=true, country_code=us",4,Bayut: Marina Gate 2 listing,0,3,,network error/timeout 3,,November 2026
+ScrapingBee,Scraping API,default tier (render_js=true on targets 2-4),5,Session (Quotes login + IP echo),,,,logged in 10.05 of 10.05 min; IP never changed,,November 2026
+Bright Data Web Unlocker,Scraping API,"Direct API, format raw, country us, no render flag",1,Books to Scrape (static),3,3,1.78,pass 3,20 titles and 20 prices,November 2026
+Bright Data Web Unlocker,Scraping API,"Direct API, format raw, country us, no render flag",2,Quotes scroll (SPA),0,3,5.0,partial 3,"HTTP 200, 0 of 30 quotes; no scroll option",November 2026
+Bright Data Web Unlocker,Scraping API,"Direct API, format raw, country us, no render flag",3,Decathlon UK: MT500 down jacket,3,3,8.49,pass 3,,November 2026
+Bright Data Web Unlocker,Scraping API,"Direct API, format raw, country us, no render flag",4,Bayut: Marina Gate 2 listing,3,3,35.86,pass 3,,November 2026
+Bright Data Web Unlocker,Scraping API,"Direct API, format raw, country us, no render flag",5,Session (Quotes login + IP echo),,,,not supported: logged in 0.0 min; IP first changed at minute 1.1,Web Unlocker rotates IPs and does not allow login cookies,November 2026
+Zyte API,Scraping API,"httpResponseBody (target 1), browserHtml (targets 2-4), geolocation US",1,Books to Scrape (static),3,3,2.64,pass 3,,November 2026
+Zyte API,Scraping API,"httpResponseBody (target 1), browserHtml (targets 2-4), geolocation US",2,Quotes scroll (SPA),3,3,12.97,pass 3,,November 2026
+Zyte API,Scraping API,"httpResponseBody (target 1), browserHtml (targets 2-4), geolocation US",3,Decathlon UK: MT500 down jacket,3,3,13.03,pass 3,,November 2026
+Zyte API,Scraping API,"httpResponseBody (target 1), browserHtml (targets 2-4), geolocation US",4,Bayut: Marina Gate 2 listing,0,3,25.85,challenge or error page 3,,November 2026
+Zyte API,Scraping API,"httpResponseBody (target 1), browserHtml (targets 2-4), geolocation US",5,Session (Quotes login + IP echo),,,,logged in 10.05 of 10.05 min; IP never changed,,November 2026
+Gologin Web Unlocker,Scraping API,GET with url only,1,Books to Scrape (static),3,3,2.57,pass 3,,November 2026
+Gologin Web Unlocker,Scraping API,GET with url only,2,Quotes scroll (SPA),0,3,1.47,partial 3,,November 2026
+Gologin Web Unlocker,Scraping API,GET with url only,3,Decathlon UK: MT500 down jacket,3,3,8.08,pass 3,,November 2026
+Gologin Web Unlocker,Scraping API,GET with url only,4,Bayut: Marina Gate 2 listing,0,3,2.74,challenge or error page 3,,November 2026
+Gologin Web Unlocker,Scraping API,GET with url only,5,Session (Quotes login + IP echo),,,,IP only (no login): 10.02 min observed; IP never changed,,November 2026
+Apify (Playwright Scraper Actor),No-code,"Playwright Scraper Actor, Apify Proxy",1,Books to Scrape (static),3,3,,pass 3,run cost $0.000,November 2026
+Apify (Playwright Scraper Actor),No-code,"Playwright Scraper Actor, Apify Proxy",2,Quotes scroll (SPA),3,3,,pass 3,"40, 40 and 100 quotes; run cost $0.000",November 2026
+Apify (Playwright Scraper Actor),No-code,"Playwright Scraper Actor, Apify Proxy",3,Decathlon UK: MT500 down jacket,0,3,,challenge or error page 3,"no fields; runs retried for about 3 minutes, $0.042 to $0.045 each",November 2026
+Apify (Playwright Scraper Actor),No-code,"Playwright Scraper Actor, Apify Proxy",4,Bayut: Marina Gate 2 listing,0,3,,challenge or error page 3,null fields; run cost $0.005,November 2026
+Apify (Playwright Scraper Actor),No-code,"Playwright Scraper Actor, Apify Proxy",5,Session (Quotes login + IP echo),,,,logged in 10 of 10 min; IP never changed,11 checks; run cost $0.137,November 2026
+Octoparse,No-code,"v10.2.1 free plan, local run, built-in browser",1,Books to Scrape (static),3,3,7.67,pass 3,20 titles and 20 prices,November 2026
+Octoparse,No-code,"v10.2.1 free plan, local run, built-in browser",2,Quotes scroll (SPA),2,3,16.3,pass 2; partial 1,80 and 90 quotes; one run stopped at 20,November 2026
+Octoparse,No-code,"v10.2.1 free plan, local run, built-in browser",3,Decathlon UK: MT500 down jacket,0,3,,challenge or error page 3,,November 2026
+Octoparse,No-code,"v10.2.1 free plan, local run, built-in browser",4,Bayut: Marina Gate 2 listing,0,3,3.33,challenge or error page 3,HTTP 503,November 2026
+Octoparse,No-code,"v10.2.1 free plan, local run, built-in browser",5,Session (Quotes login + IP echo),,,,not completed: run ended after 54 s,22 of 22 URLs failed,November 2026
+Firecrawl,AI scraping,"v2/scrape, HTML + AI JSON, proxy auto, US",1,Books to Scrape (static),3,3,8.8,pass 3,,November 2026
+Firecrawl,AI scraping,"v2/scrape, HTML + AI JSON, proxy auto, US",2,Quotes scroll (SPA),0,3,17.87,partial 3,,November 2026
+Firecrawl,AI scraping,"v2/scrape, HTML + AI JSON, proxy auto, US",3,Decathlon UK: MT500 down jacket,3,3,6.55,pass 3,,November 2026
+Firecrawl,AI scraping,"v2/scrape, HTML + AI JSON, proxy auto, US",4,Bayut: Marina Gate 2 listing,0,3,2.15,challenge or error page 3,,November 2026
+Firecrawl,AI scraping,"v2/scrape, HTML + AI JSON, proxy auto, US",5,Session (Quotes login + IP echo),,,,IP only (no login): 10.02 min observed; IP never changed,,November 2026
+Browserbase,AI scraping,"Free plan, proxies off, Playwright over CDP",1,Books to Scrape (static),3,3,10.79,pass 3,,November 2026
+Browserbase,AI scraping,"Free plan, proxies off, Playwright over CDP",2,Quotes scroll (SPA),3,3,16.68,pass 3,,November 2026
+Browserbase,AI scraping,"Free plan, proxies off, Playwright over CDP",3,Decathlon UK: MT500 down jacket,3,3,20.0,pass 3,one response had HTTP 403 with every field present,November 2026
+Browserbase,AI scraping,"Free plan, proxies off, Playwright over CDP",4,Bayut: Marina Gate 2 listing,0,3,13.47,challenge or error page 3,HTTP 503,November 2026
+Browserbase,AI scraping,"Free plan, proxies off, Playwright over CDP",5,Session (Quotes login + IP echo),,,,logged in 4.05 of 10 min; IP first changed at minute 4.05,browser session closed around minute 5,November 2026
+TinyFish,AI scraping,"agent API, default settings, no proxy configuration",1,Books to Scrape (static),3,3,26.3,pass 3,,November 2026
+TinyFish,AI scraping,"agent API, default settings, no proxy configuration",2,Quotes scroll (SPA),3,3,67.69,pass 3,"40, 50 and 40 quotes",November 2026
+TinyFish,AI scraping,"agent API, default settings, no proxy configuration",3,Decathlon UK: MT500 down jacket,3,3,67.07,pass 3,,November 2026
+TinyFish,AI scraping,"agent API, default settings, no proxy configuration",4,Bayut: Marina Gate 2 listing,2,3,95.79,pass 2; no fields 1,the failed run returned HTTP 200 with no usable fields,November 2026
+TinyFish,AI scraping,"agent API, default settings, no proxy configuration",5,Session (Quotes login + IP echo),,,,login confirmed once; persistence not measurable,each agent run starts a fresh browser,November 2026
+Gologin Cloud Browser (scripted),Persistent browser infrastructure,"Playwright over CDP, profile with a residential proxy",1,Books to Scrape (static),3,3,4.47,pass 3,,November 2026
+Gologin Cloud Browser (scripted),Persistent browser infrastructure,"Playwright over CDP, profile with a residential proxy",2,Quotes scroll (SPA),3,3,9.06,pass 3,,November 2026
+Gologin Cloud Browser (scripted),Persistent browser infrastructure,"Playwright over CDP, profile with a residential proxy",3,Decathlon UK: MT500 down jacket,3,3,11.07,pass 3,,November 2026
+Gologin Cloud Browser (scripted),Persistent browser infrastructure,"Playwright over CDP, profile with a residential proxy",4,Bayut: Marina Gate 2 listing,3,3,13.84,pass 3,,November 2026
+Gologin Cloud Browser (scripted),Persistent browser infrastructure,"Playwright over CDP, profile with a residential proxy",5,Session (Quotes login + IP echo),,,,logged in 10.06 of 10.06 min; IP never changed,still logged in after stop and restart,November 2026
+Gologin Cloud Browser + MCP,Persistent browser infrastructure,"gologin-mcp + Playwright MCP, profile with a residential proxy",1,Books to Scrape (static),3,3,12.05,pass 3,,November 2026
+Gologin Cloud Browser + MCP,Persistent browser infrastructure,"gologin-mcp + Playwright MCP, profile with a residential proxy",2,Quotes scroll (SPA),3,3,28.67,pass 3,,November 2026
+Gologin Cloud Browser + MCP,Persistent browser infrastructure,"gologin-mcp + Playwright MCP, profile with a residential proxy",3,Decathlon UK: MT500 down jacket,3,3,37.04,pass 3,,November 2026
+Gologin Cloud Browser + MCP,Persistent browser infrastructure,"gologin-mcp + Playwright MCP, profile with a residential proxy",4,Bayut: Marina Gate 2 listing,3,3,31.44,pass 3,,November 2026
+Gologin Cloud Browser + MCP,Persistent browser infrastructure,"gologin-mcp + Playwright MCP, profile with a residential proxy",5,Session (Quotes login + IP echo),,,,logged in 10.35 of 10.35 min; IP never changed,still logged in after stop and restart,November 2026

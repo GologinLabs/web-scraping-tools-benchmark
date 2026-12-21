@@ -1,0 +1,59 @@
+{
+  "tool": "playwright",
+  "run_id": "20261109T155403Z_raw",
+  "started_at_utc": "2026-11-09T15:54:03.863Z",
+  "finished_at_utc": "2026-11-09T16:05:36.706Z",
+  "targets": {
+    "1": {
+      "target": "Books to Scrape (static)",
+      "passes": 3,
+      "runs": 3,
+      "outcomes": {
+        "pass": 3
+      },
+      "avg_response_s": 4.21,
+      "avg_response_pass_only_s": 4.21
+    },
+    "2": {
+      "target": "Quotes scroll (SPA)",
+      "passes": 3,
+      "runs": 3,
+      "outcomes": {
+        "pass": 3
+      },
+      "avg_response_s": 6.17,
+      "avg_response_pass_only_s": 6.17
+    },
+    "3": {
+      "target": "Decathlon UK: MT500 down jacket",
+      "passes": 0,
+      "runs": 3,
+      "outcomes": {
+        "blocked": 3
+      },
+      "avg_response_s": 5.56,
+      "avg_response_pass_only_s": null
+    },
+    "4": {
+      "target": "Bayut: Marina Gate 2 listing",
+      "passes": 0,
+      "runs": 3,
+      "outcomes": {
+        "blocked": 3
+      },
+      "avg_response_s": 5.44,
+      "avg_response_pass_only_s": null
+    }
+  },
+  "session": {
+    "ticks": 11,
+    "minutes_observed": 10.01,
+    "logged_in_minutes": 10.01,
+    "ip_first_changed_at_minute": null,
+    "ip_checks_ok": 11,
+    "ip_stayed_same": true,
+    "login_ok": true,
+    "cookie_handling": "browser context",
+    "note": "one context kept open for the whole test"
+  }
+}

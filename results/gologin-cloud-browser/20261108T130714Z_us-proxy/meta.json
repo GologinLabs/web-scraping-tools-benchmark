@@ -1,0 +1,48 @@
+{
+  "tool": "gologin-cloud-browser",
+  "run_id": "20261108T130714Z_us-proxy",
+  "started_at_utc": "2026-11-08T13:07:14.505Z",
+  "args": {
+    "targets": "1,2,3,4,5",
+    "runs": 3,
+    "delay": 2.0,
+    "timeout": 180,
+    "session_minutes": 10,
+    "session_interval": 60,
+    "label": "us-proxy",
+    "no_raw": false
+  },
+  "params": {
+    "driver": "playwright connect_over_cdp",
+    "endpoint": "wss://cloudbrowser.gologin.com/connect",
+    "tabs": "new tab per run"
+  },
+  "targets": {
+    "1": {
+      "name": "Books to Scrape (static)",
+      "url": "https://books.toscrape.com/catalogue/page-1.html",
+      "pass_rule": "20 titles and 20 prices"
+    },
+    "2": {
+      "name": "Quotes scroll (SPA)",
+      "url": "https://quotes.toscrape.com/scroll",
+      "pass_rule": "30+ quotes (three XHR loads)"
+    },
+    "3": {
+      "name": "Decathlon UK: MT500 down jacket",
+      "url": "https://www.decathlon.co.uk/p/mens-mountain-and-trekking-padded-and-hooded-jacket-mt500-10degc/331150/c98c98m8619766",
+      "pass_rule": "title, current price, star rating, review count"
+    },
+    "4": {
+      "name": "Bayut: Marina Gate 2 listing",
+      "url": "https://www.bayut.com/property/details-12407213.html",
+      "pass_rule": "title, price (AED and period), bedrooms, bathrooms, area"
+    },
+    "5": {
+      "name": "Quotes login (session, 10 min)",
+      "url": "https://quotes.toscrape.com/login",
+      "pass_rule": "every page shows Logout for 10 min; record minute the IP changes"
+    }
+  },
+  "python": "3.13.3"
+}

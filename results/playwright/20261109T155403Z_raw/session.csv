@@ -1,0 +1,12 @@
+run_id,tool,tick,minute,at_utc,elapsed_s,logged_in,exit_ip,ip_changed,http_status,note
+20261109T155403Z_raw,playwright,0,0.02,2026-11-09T15:55:35.936Z,1.2,True,IP A,False,200,page 1
+20261109T155403Z_raw,playwright,1,1.01,2026-11-09T15:56:35.937Z,0.624,True,IP A,False,200,page 2
+20261109T155403Z_raw,playwright,2,2.01,2026-11-09T15:57:35.937Z,0.562,True,IP A,False,200,page 3
+20261109T155403Z_raw,playwright,3,3.02,2026-11-09T15:58:35.937Z,1.469,True,IP A,False,200,page 4
+20261109T155403Z_raw,playwright,4,4.02,2026-11-09T15:59:35.938Z,1.132,True,IP A,False,200,page 5
+20261109T155403Z_raw,playwright,5,5.01,2026-11-09T16:00:35.937Z,0.617,True,IP A,False,200,page 6
+20261109T155403Z_raw,playwright,6,6.01,2026-11-09T16:01:35.937Z,0.535,True,IP A,False,200,page 7
+20261109T155403Z_raw,playwright,7,7.01,2026-11-09T16:02:35.937Z,0.609,True,IP A,False,200,page 8
+20261109T155403Z_raw,playwright,8,8.02,2026-11-09T16:03:35.937Z,1.071,True,IP A,False,200,page 9
+20261109T155403Z_raw,playwright,9,9.01,2026-11-09T16:04:35.936Z,0.572,True,IP A,False,200,page 10
+20261109T155403Z_raw,playwright,10,10.01,2026-11-09T16:05:35.937Z,0.588,True,IP A,False,200,page 1

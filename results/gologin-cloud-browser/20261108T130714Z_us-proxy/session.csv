@@ -1,0 +1,12 @@
+run_id,tool,tick,minute,at_utc,elapsed_s,logged_in,exit_ip,ip_changed,http_status,note
+20261108T130714Z_us-proxy,gologin-cloud-browser,0,0.05,2026-11-08T13:09:55.362Z,2.972,True,IP A,False,200,page 1
+20261108T130714Z_us-proxy,gologin-cloud-browser,1,1.04,2026-11-08T13:10:55.362Z,2.41,True,IP A,False,200,page 2
+20261108T130714Z_us-proxy,gologin-cloud-browser,2,2.22,2026-11-08T13:11:55.363Z,13.334,True,IP A,False,200,page 3
+20261108T130714Z_us-proxy,gologin-cloud-browser,3,3.04,2026-11-08T13:12:55.362Z,2.526,True,IP A,False,200,page 4
+20261108T130714Z_us-proxy,gologin-cloud-browser,4,4.25,2026-11-08T13:13:55.362Z,15.057,True,IP A,False,200,page 5
+20261108T130714Z_us-proxy,gologin-cloud-browser,5,5.05,2026-11-08T13:14:55.355Z,3.126,True,IP A,False,200,page 6
+20261108T130714Z_us-proxy,gologin-cloud-browser,6,6.25,2026-11-08T13:15:55.342Z,15.059,True,IP A,False,200,page 7
+20261108T130714Z_us-proxy,gologin-cloud-browser,7,7.06,2026-11-08T13:16:55.329Z,3.329,True,IP A,False,200,page 8
+20261108T130714Z_us-proxy,gologin-cloud-browser,8,8.05,2026-11-08T13:17:55.316Z,2.839,True,IP A,False,200,page 9
+20261108T130714Z_us-proxy,gologin-cloud-browser,9,9.26,2026-11-08T13:18:55.303Z,15.442,True,IP A,False,200,page 10
+20261108T130714Z_us-proxy,gologin-cloud-browser,10,10.06,2026-11-08T13:19:55.289Z,3.59,True,IP A,False,200,page 1

@@ -1,0 +1,12 @@
+run_id,tool,tick,minute,at_utc,elapsed_s,logged_in,exit_ip,ip_changed,http_status,note
+20261107T153019Z,gologin-web-unlocker,0,0.02,2026-11-07T15:31:29.790Z,1.439,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,1,1.03,2026-11-07T15:32:29.790Z,1.513,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,2,2.02,2026-11-07T15:33:29.791Z,1.226,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,3,3.02,2026-11-07T15:34:29.791Z,1.17,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,4,4.02,2026-11-07T15:35:29.790Z,1.243,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,5,5.02,2026-11-07T15:36:29.791Z,1.202,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,6,6.02,2026-11-07T15:37:29.790Z,1.092,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,7,7.02,2026-11-07T15:38:29.791Z,1.104,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,8,8.02,2026-11-07T15:39:29.791Z,1.261,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,9,9.02,2026-11-07T15:40:29.791Z,1.223,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour
+20261107T153019Z,gologin-web-unlocker,10,10.02,2026-11-07T15:41:29.790Z,1.157,,IP A,False,200,no session parameter set (GOLOGIN_WU_SESSION_PARAM); measures default IP behaviour

@@ -1,0 +1,2 @@
+# Uses only the shared requirements (requests); kept so every tool has the same layout.
+requests>=2.31

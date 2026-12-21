@@ -1,0 +1,12 @@
+run_id,tool,tick,minute,at_utc,elapsed_s,logged_in,exit_ip,ip_changed,http_status,note
+20261108T154438Z_raw,selenium,0,0.04,2026-11-08T15:48:19.612Z,2.123,True,IP A,False,,page 1
+20261108T154438Z_raw,selenium,1,1.02,2026-11-08T15:49:19.612Z,1.251,True,IP A,False,,page 2
+20261108T154438Z_raw,selenium,2,2.02,2026-11-08T15:50:19.613Z,1.29,True,IP A,False,,page 3
+20261108T154438Z_raw,selenium,3,3.03,2026-11-08T15:51:19.613Z,1.808,True,IP A,False,,page 4
+20261108T154438Z_raw,selenium,4,4.02,2026-11-08T15:52:19.613Z,1.417,True,IP A,False,,page 5
+20261108T154438Z_raw,selenium,5,5.02,2026-11-08T15:53:19.613Z,1.471,True,IP A,False,,page 6
+20261108T154438Z_raw,selenium,6,6.03,2026-11-08T15:54:19.613Z,2.019,True,IP A,False,,page 7
+20261108T154438Z_raw,selenium,7,7.02,2026-11-08T15:55:19.613Z,1.004,True,IP A,False,,page 8
+20261108T154438Z_raw,selenium,8,8.02,2026-11-08T15:56:19.614Z,1.159,True,IP A,False,,page 9
+20261108T154438Z_raw,selenium,9,9.03,2026-11-08T15:57:19.614Z,1.976,True,IP A,False,,page 10
+20261108T154438Z_raw,selenium,10,10.02,2026-11-08T15:58:19.613Z,1.291,True,IP A,False,,page 1

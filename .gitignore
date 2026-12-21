@@ -1,3 +1,18 @@
+# Credentials: never commit real .env files (only .env.example)
+.env
+**/.env
+!**/.env.example
+
+# Local environment
+.venv/
 __pycache__/
 *.pyc
-.env
+
+# Raw page snapshots can be large; commit summaries/CSVs, keep raw/ local by default.
+# Remove this line if you want the raw HTML and screenshots in the repo.
+results/**/raw/
+
+# Local MCP configs hold your token; only the *.example.json files are committed
+pw-gologin.json
+.mcp.json
+.playwright-mcp/

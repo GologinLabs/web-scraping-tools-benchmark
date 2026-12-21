@@ -1,6 +1,0 @@
-{
-  "mcpServers": {
-    "gologin-mcp": { "command": "npx", "args": ["-y", "gologin-mcp"], "env": { "API_TOKEN": "<token>" } },
-    "playwright": { "command": "npx", "args": ["-y", "@playwright/mcp", "--config", "pw-gologin.json"] }
-  }
-}

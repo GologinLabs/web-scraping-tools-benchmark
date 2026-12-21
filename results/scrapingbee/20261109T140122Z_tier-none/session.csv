@@ -1,0 +1,12 @@
+run_id,tool,tick,minute,at_utc,elapsed_s,logged_in,exit_ip,ip_changed,http_status,note
+20261109T140122Z_tier-none,scrapingbee,0,0.05,2026-11-09T14:03:51.018Z,2.906,True,IP A,False,200,page 1
+20261109T140122Z_tier-none,scrapingbee,1,1.08,2026-11-09T14:04:51.018Z,5.026,True,IP A,False,200,page 2
+20261109T140122Z_tier-none,scrapingbee,2,2.05,2026-11-09T14:05:51.018Z,3.2,True,IP A,False,200,page 3
+20261109T140122Z_tier-none,scrapingbee,3,3.09,2026-11-09T14:06:51.018Z,5.29,True,IP A,False,200,page 4
+20261109T140122Z_tier-none,scrapingbee,4,4.05,2026-11-09T14:07:51.018Z,2.813,True,IP A,False,200,page 5
+20261109T140122Z_tier-none,scrapingbee,5,5.05,2026-11-09T14:08:51.018Z,3.243,True,IP A,False,200,page 6
+20261109T140122Z_tier-none,scrapingbee,6,6.05,2026-11-09T14:09:51.018Z,2.991,True,IP A,False,200,page 7
+20261109T140122Z_tier-none,scrapingbee,7,7.07,2026-11-09T14:10:51.019Z,4.21,True,IP A,False,200,page 8
+20261109T140122Z_tier-none,scrapingbee,8,8.05,2026-11-09T14:11:51.018Z,2.992,True,IP A,False,200,page 9
+20261109T140122Z_tier-none,scrapingbee,9,9.07,2026-11-09T14:12:51.018Z,4.191,True,IP A,False,200,page 10
+20261109T140122Z_tier-none,scrapingbee,10,10.05,2026-11-09T14:13:51.018Z,3.178,True,IP A,False,200,page 1

@@ -1,0 +1,29 @@
+{
+  "tool": "scraperapi",
+  "run_id": "20261118T085100Z_rerun-premium",
+  "started_at_utc": "2026-11-18T08:51:00.572Z",
+  "finished_at_utc": "2026-11-18T08:55:10.919Z",
+  "targets": {
+    "3": {
+      "target": "Decathlon UK: MT500 down jacket",
+      "passes": 3,
+      "runs": 3,
+      "outcomes": {
+        "pass": 3
+      },
+      "avg_response_s": 22.87,
+      "avg_response_pass_only_s": 22.87
+    },
+    "4": {
+      "target": "Bayut: Marina Gate 2 listing",
+      "passes": 0,
+      "runs": 3,
+      "outcomes": {
+        "blocked": 3
+      },
+      "avg_response_s": 56.29,
+      "avg_response_pass_only_s": null
+    }
+  },
+  "session": null
+}

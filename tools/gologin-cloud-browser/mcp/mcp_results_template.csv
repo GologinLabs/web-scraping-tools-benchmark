@@ -1,0 +1,2 @@
+tested_at_utc,client,client_version,profile_id,target_id,target,prompt_used,outcome,fields_returned,minutes_taken,gif_file,notes
+2026-11-__T__:__:__Z,Claude Desktop,,your_profile_id,4,Bayut: Marina Gate 2 listing,"see MCP_TEST.md prompt 4",pass|partial|blocked|error,,,,
